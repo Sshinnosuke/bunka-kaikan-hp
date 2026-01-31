@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>三郷市文化会館｜埼玉県のイベントホール・貸し会議室</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <a href="#" class="logo">三郷市文化会館</a>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#hero">トップ</a></li>
+                    <li><a href="#news">お知らせ</a></li>
+                    <li><a href="#events">主催事業</a></li>
+                    <li><a href="#facilities">施設一覧</a></li>
+                    <li><a href="#access">アクセス</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="メニューを開閉">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-text">
+                <h1>彩り、響き、集う。</h1>
+                <p>三郷市文化会館は、音楽、芸術、そして地域の皆様の交流を育む文化の拠点です。</p>
+            </div>
+        </section>
+
+        <section id="news" class="container">
+            <h2>お知らせ</h2>
+            <div id="news-list-container">
+                <!-- News items will be dynamically inserted here by JavaScript -->
+            </div>
+        </section>
+
+        <section id="events" class="container">
+            <h2>主催事業</h2>
+            <div class="event-grid">
+                <!-- Event items will be dynamically inserted here by JavaScript -->
+            </div>
+        </section>
+
+        <section id="facilities" class="container">
+            <h2>施設一覧</h2>
+            <div class="facility-grid">
+                <div class="facility-card room" data-room="large-hall">
+                    <img src="image/large-hall.jpg" alt="大ホール" class="facility-card-img">
+                    <div class="facility-card-content">
+                        <h3>大ホール</h3>
+                        <p>面積540㎡、収容人数1,292席。本格的なホールです。</p>
+                        <span class="details-link">詳細を見る <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="facility-card room" data-room="small-hall">
+                    <img src="image/small-hall.jpg" alt="小ホール" class="facility-card-img">
+                    <div class="facility-card-content">
+                        <h3>小ホール</h3>
+                        <p>面積220㎡、収容人数390席。多目的にご利用いただけます。</p>
+                        <span class="details-link">詳細を見る <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="facility-card room" data-room="exhibition-room">
+                    <img src="image/exhibition-room.jpg" alt="展示室" class="facility-card-img">
+                    <div class="facility-card-content">
+                        <h3>展示室</h3>
+                        <p>面積233㎡。絵画、写真、書道など、アート作品の展示に。</p>
+                        <span class="details-link">詳細を見る <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="facility-card room" data-room="large-conference-room">
+                    <img src="image/conference-room.jpg" alt="大会議室" class="facility-card-img">
+                    <div class="facility-card-content">
+                        <h3>大会議室</h3>
+                        <p>面積185.31㎡、収容人数146人。大人数での会議に。</p>
+                        <span class="details-link">詳細を見る <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="facility-card room" data-room="medium-conference-room">
+                    <img src="image/conference-room.jpg" alt="中会議室" class="facility-card-img">
+                    <div class="facility-card-content">
+                        <h3>中会議室</h3>
+                        <p>面積102.95㎡、収容人数74人。中規模の会議や研修に。</p>
+                        <span class="details-link">詳細を見る <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="facility-card room" data-room="small-conference-room">
+                    <img src="image/conference-room.jpg" alt="小会議室" class="facility-card-img">
+                    <div class="facility-card-content">
+                        <h3>小会議室</h3>
+                        <p>面積51.48㎡、収容人数22人。少人数のミーティングに。</p>
+                        <span class="details-link">詳細を見る <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="facility-card room" data-room="av-room">
+                    <img src="image/exhibition-room.jpg" alt="視聴覚室" class="facility-card-img">
+                    <div class="facility-card-content">
+                        <h3>視聴覚室</h3>
+                        <p>面積107.35㎡、収容人数45人。映像上映やプレゼンに。</p>
+                        <span class="details-link">詳細を見る <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="facility-card room" data-room="japanese-room">
+                    <img src="image/chorus.jpg" alt="和室" class="facility-card-img">
+                    <div class="facility-card-content">
+                        <h3>和室</h3>
+                        <p>面積17.5畳、収容人数15人程度。お茶会や着付け教室に。</p>
+                        <span class="details-link">詳細を見る <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="facility-card room" data-room="practice-room-1">
+                    <img src="image/jazz.jpg" alt="練習室1" class="facility-card-img">
+                    <div class="facility-card-content">
+                        <h3>練習室1</h3>
+                        <p>面積126.90㎡、収容人数50人程度。合唱や楽器の練習に。</p>
+                        <span class="details-link">詳細を見る <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="facility-card room" data-room="practice-room-2">
+                    <img src="image/jazz.jpg" alt="練習室2" class="facility-card-img">
+                    <div class="facility-card-content">
+                        <h3>練習室2</h3>
+                        <p>面積43.78㎡、収容人数15人程度。個人練習や少人数での練習に。</p>
+                        <span class="details-link">詳細を見る <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="access" class="container">
+            <h2>アクセス</h2>
+            <div class="access-grid">
+                <div class="access-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3236.602330332835!2d139.8804913152614!3d35.78532398017019!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018939988169999%3A0x497339414264a563!2z5LiJ6YO35biC5paT5Y2D5L2P6aSo!5e0!3m2!1sja!2sjp!4v1672548316273!5m2!1sja!2sjp" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="access-details">
+                    <div class="access-method">
+                        <i class="fas fa-train"></i>
+                        <div>
+                            <h3>電車でお越しの方</h3>
+                            <p>JR武蔵野線「三郷駅」北口より徒歩約15分</p>
+                        </div>
+                    </div>
+                    <div class="access-method">
+                        <i class="fas fa-bus"></i>
+                        <div>
+                            <h3>バスでお越しの方</h3>
+                            <p>東武バス・京成バス「文化会館東」下車 徒歩1分</p>
+                        </div>
+                    </div>
+                    <div class="access-method">
+                        <i class="fas fa-car"></i>
+                        <div>
+                            <h3>お車でお越しの方</h3>
+                            <p>首都高速6号三郷線・常磐自動車道「三郷IC」より約10分<br>※約300台収容の無料駐車場がございます。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>三郷市文化会館</h3>
+                <p>〒341-0018 埼玉県三郷市早稲田五丁目4番地1</p>
+                <p>TEL: 048-957-2511 / FAX: 048-957-2513</p>
+            </div>
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="#hero">トップ</a></li>
+                    <li><a href="#news">お知らせ</a></li>
+                    <li><a href="#events">主催事業</a></li>
+                    <li><a href="#facilities">施設一覧</a></li>
+                    <li><a href="#access">アクセス</a></li>
+                    <li><a href="#">プライバシーポリシー</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 三郷市文化会館. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modal Structure -->
+    <div id="detail-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2 id="modal-title"></h2>
+
+            <!-- Container for facility details -->
+            <div id="facility-details-container">
+                <div class="modal-tabs">
+                    <button class="modal-tab-button active" data-modaltab="overview-tab">概要</button>
+                    <button class="modal-tab-button" data-modaltab="fees-tab">利用料金</button>
+                </div>
+
+                <div id="overview-tab" class="modal-tab-content active">
+                    <img id="modal-facility-img" src="" alt="施設画像">
+                    <p id="modal-facility-desc"></p>
+                </div>
+                <div id="fees-tab" class="modal-tab-content">
+                    <table id="modal-fees-table"></table>
+                </div>
+            </div>
+
+            <!-- Container for event details -->
+            <div id="event-details-container" style="display: none;">
+                <img id="modal-event-img" src="" alt="イベント画像">
+                <p id="modal-event-time"></p>
+                <p id="modal-event-desc"></p>
+                <a id="modal-event-ticket-link" href="#" class="btn" target="_blank" rel="noopener noreferrer">チケット情報</a>
+            </div>
+
+            <!-- Container for news details -->
+            <div id="news-details-container" style="display: none;">
+                <p id="modal-news-content"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
